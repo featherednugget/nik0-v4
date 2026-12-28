@@ -388,7 +388,7 @@ $(async function () {
             let url
             switch (true) {
                 case btn.id === 'github':
-                    url = 'https://github.com/sysangl/'
+                    url = 'https://github.com/featherednugget/'
                     break
                 case btn.id === 'avali':
                     url = 'https://avali.zone/'
@@ -396,6 +396,8 @@ $(async function () {
                 case btn.id === 'zor':
                     url = 'https://zoruniverse.info/'
                     break
+                case btn.id === 'itch':
+                    url = 'https://featherednugget.itch.io/'
                 default:
                     window.location.href = 'comingsoon'
                     return
